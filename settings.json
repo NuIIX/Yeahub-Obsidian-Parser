@@ -1,0 +1,51 @@
+{
+  "output_directory": "/",
+  "headers": {
+    "Authorization": "Bearer ..."
+  },
+  "parsers": {
+    "questions": {
+      "enabled": true,
+      "api_url": "https://api.yeahub.ru/questions?page=1&limit=100000&skillFilterMode=ANY&specialization=33&profileId=a8291cde-c3eb-4014-9c31-aea97e86a503",
+      "fields_to_save": {
+        "title": true,
+        "description": true,
+        "longAnswer": true,
+        "rate": true,
+        "complexity": true,
+        "updatedAt": true,
+        "keywords": true,
+        "questionSpecializations": true,
+        "id": false,
+        "code": false,
+        "createdAt": false,
+        "createdBy": false,
+        "imageSrc": false,
+        "questionSkills": false,
+        "shortAnswer": false,
+        "status": false,
+        "updatedBy": false
+      }
+    },
+    "collections": {
+      "enabled": true,
+      "api_url": "https://api.yeahub.ru/collections?limit=10000&specializations=33",
+      "fields_to_save": {
+        "data_title": true,
+        "data_description": true,
+        "data_updatedAt": true,
+        "data_keywords": true,
+        "questionsCount": true,
+        "specializations_title": true,
+        "company_description": true,
+        "company_id": false,
+        "company_title": false,
+        "createdAt": false,
+        "createdBy": false,
+        "id": false,
+        "imageSrc": false,
+        "isFree": false
+      }
+    }
+  }
+}
